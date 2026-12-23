@@ -11,7 +11,7 @@ Qualcomm 및 Samsung System LSI 플랫폼에서 6년 이상 모바일 카메라 
 - **고객 이슈 분석** · Preview와 Snapshot의 차이를 살피고 원인이 확인된 범위와 추가 검증이 필요한 조건을 구분해 전달했습니다.
 - **업무 개선** · 반복 촬영과 동일 ROI 비교에 필요한 기능을 정하고, 직접 사용하면서 발견한 오류와 측정 제한을 검토했습니다.
 
-## 대표 프로젝트 · Camera IQ Analyzer v0.4.3
+## 프로젝트 대표사례 · Camera IQ Analyzer v0.4.3
 
 암부 Noise가 줄어든 장면에서 Fine Detail도 손실됐는지 확인하기 위해 Windows 분석 도구를 기획했습니다. 같은 사진의 **Original → Weak NR → Strong NR**을 동일 좌표와 배율로 비교합니다.
 
